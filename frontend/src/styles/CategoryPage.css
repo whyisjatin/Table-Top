@@ -1,0 +1,37 @@
+.category-page{
+    width:95%;
+    margin:auto;
+    padding:30px 0;
+}
+
+.back-button{
+    text-decoration:none;
+    color:#0f9d58;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.category-page h1{
+    margin:20px 0 30px;
+    font-size:38px;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.ad-section{
+    grid-column:1/-1;
+}
+
+@media(max-width:768px){
+
+.menu-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
