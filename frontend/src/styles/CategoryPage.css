@@ -18,20 +18,10 @@
 
 .menu-grid{
     display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:20px;
+    grid-template-columns: 1fr; /* Single column list view as sketched */
+    gap: 0; /* Remove gap so borders touch */
 }
 
 .ad-section{
     grid-column:1/-1;
-}
-
-@media(max-width:768px){
-
-.menu-grid{
-
-grid-template-columns:1fr;
-
-}
-
 }

@@ -1,4 +1,5 @@
 import "../styles/CartDrawer.css";
+import BannerAd from "./BannerAd";
 
 function CartDrawer({
   cart,
@@ -102,6 +103,8 @@ function CartDrawer({
             >
               🛒 Place Order
             </button>
+            
+            <BannerAd />
           </>
         )}
       </div>

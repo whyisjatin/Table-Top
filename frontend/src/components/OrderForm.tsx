@@ -25,7 +25,7 @@ function OrderForm({ isOpen, setIsOpen }) {
 
         <textarea
           placeholder="Special Instructions (Optional)"
-          rows="4"
+          rows={4}
         />
 
         <button className="confirm-btn">
